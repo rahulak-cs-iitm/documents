@@ -1,0 +1,21 @@
+(
+  TI=(adaptive OR selective OR dynamic OR "input")
+  OR AB=(adaptive OR selective OR dynamic OR "input")
+)
+AND AB=(
+  "fault toleran*" OR "soft error*" OR "single event upset"
+  OR SEU OR radiation OR ECC OR TMR
+)
+AND AB=(
+  spacecraft OR avionic* OR "on-board" OR "RISC-V" OR FPGA
+  OR cache OR DRAM OR GPU OR "neural network" OR "DNN accelerator"
+)
+AND (PY=(2016-2020) OR PY=(2021-2025) OR PY=2026)
+
+----
+
+Select Research Areas: Engineering or Computer Science
+
+(to avoid control/physics or other domain papers)
+
+--> 1528 documents listed 
